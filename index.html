@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <!-- 让页面在手机上显示得更舒服 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=yes">
+    <title>路边摊 · 扫码点单</title>
+    <style>
+        body { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, sans-serif; background: #fef9e8; margin: 0; padding: 20px; }
+        .menu-container { max-width: 500px; margin: 0 auto; background: white; border-radius: 32px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); overflow: hidden; padding: 20px 24px 40px; }
+        h1 { font-size: 28px; font-weight: 800; margin: 0 0 8px 0; display: flex; align-items: center; gap: 8px; }
+        .badge { background: #f3f0e7; color: #b45f2b; padding: 4px 12px; border-radius: 40px; font-size: 14px; font-weight: 500; display: inline-block; margin-bottom: 20px; }
+        .item { display: flex; justify-content: space-between; align-items: center; padding: 14px 0; border-bottom: 1px solid #f0ede5; }
+        .item-name { font-weight: 500; font-size: 17px; }
+        .item-price { font-weight: 700; color: #e67e22; font-size: 18px; }
+        .footer { margin-top: 28px; text-align: center; color: #aaa; font-size: 12px; border-top: 1px solid #f0ede5; padding-top: 20px; }
+    </style>
+</head>
+<body>
+<div class="menu-container">
+    <!-- 1️⃣ 摊位名称，可以改成你的店名 -->
+    <h1> 喵北饮品 <span style="font-size: 20px;">🌶️</span></h1>
+    <div class="badge">⏱️ 现点现做 · 扫码下单</div>
+
+    <!-- 2️⃣ 菜单列表 —— 直接在这里改菜名和价格 -->
+    <div class="item"><span class="item-name">  粉雾柠檬水  </span><span class="item-price">¥ 6</span></div>
+    <div class="item"><span class="item-name">  茉莉黄油奶绿  </span><span class="item-price">¥ 10</span></div>
+    <div class="item"><span class="item-name">  小黄油拿铁  </span><span class="item-price">¥ 15</span></div>
+    <div class="item"><span class="item-name">  晚风荔蜜瓜  </span><span class="item-price">¥ 21</span></div>
+    <div class="item"><span class="item-name">  暂无  </span><span class="item-price">¥ 0</span></div>
+
+    <div class="footer">📱 扫码点单 · 桌边立牌可用<br>👨‍🍳 下单后请稍等，叫号取餐</div>
+</div>
+</body>
+</html>
